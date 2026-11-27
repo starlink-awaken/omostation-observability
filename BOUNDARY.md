@@ -36,7 +36,7 @@ status: active
 ## 4. 配置 / SSOT
 
 - 项目源码：`projects/observability/`
-- 入口定义：`projects/observability/pyproject.toml` 或 `package.json`
+- 入口定义：`projects/observability/docker-compose.yml`
 - 测试：`cd projects/observability && docker compose up -d`
 
 ## 架构演进与项目边界索引
