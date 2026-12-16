@@ -64,4 +64,4 @@ docker compose config -q  # 验证配置
 
 ---
 
-*项目元数据: [`../../docs/project-registry.yaml`](../../docs/project-registry.yaml)*
+*项目元数据: [`../../docs/project-registry.yaml`](https://github.com/starlink-awaken/omostation/blob/main/docs/project-registry.yaml)*

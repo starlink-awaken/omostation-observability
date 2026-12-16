@@ -17,7 +17,7 @@ status: active
 
 1. [`AGENTS.md`](AGENTS.md)
 2. The deployment files directly related to the task
-3. Workspace context in [`../../CLAUDE.md`](../../CLAUDE.md) when the task crosses project boundaries
+3. Workspace context in [`../../CLAUDE.md`](https://github.com/starlink-awaken/omostation/blob/main/CLAUDE.md) when the task crosses project boundaries
 
 ## Project Role
 

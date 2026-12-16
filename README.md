@@ -61,8 +61,8 @@ docker compose --env-file .env config -q
 - [ARCHITECTURE.md](ARCHITECTURE.md) — Project architecture
 - [BOUNDARY.md](BOUNDARY.md) — System boundary
 - [CALLCHAIN.md](CALLCHAIN.md) — Call chain
-- [Workspace Architecture](../../ARCHITECTURE.md)
-- [Project Registry](../../docs/project-registry.yaml)
+- [Workspace Architecture](https://github.com/starlink-awaken/omostation/blob/main/ARCHITECTURE.md)
+- [Project Registry](https://github.com/starlink-awaken/omostation/blob/main/docs/project-registry.yaml)
 ## Project Governance
 
 - [Contributing](CONTRIBUTING.md)

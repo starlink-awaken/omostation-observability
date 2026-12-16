@@ -16,7 +16,7 @@ status: active
 > **Health**: See local infrastructure verification
 > **SSOT**: 基础设施可用性、服务状态以本地运行验证和 workspace governance SSOT 为准
 >
-> 系统全景参见：[`../../docs/PANORAMA.md`](../../docs/PANORAMA.md)
+> 系统全景参见：[`../../docs/PANORAMA.md`](https://github.com/starlink-awaken/omostation/blob/main/docs/PANORAMA.md)
 
 ---
 
@@ -50,4 +50,4 @@ cd projects/observability && docker compose up -d
 
 ## 架构概览
 
-参见工作区架构概览图：[`../../docs/ARCHITECTURE-DIAGRAM.md`](../../docs/ARCHITECTURE-DIAGRAM.md)
+参见工作区架构概览图：[`../../docs/ARCHITECTURE-DIAGRAM.md`](https://github.com/starlink-awaken/omostation/blob/main/docs/ARCHITECTURE-DIAGRAM.md)

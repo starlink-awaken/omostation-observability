@@ -23,4 +23,4 @@ All notable changes to the eCOS observability stack (Langfuse + Webhook Bridge) 
 
 ## Notes
 
-This project follows the workspace release cadence. For cross-project changes that affect observability, also update the workspace root [`CHANGELOG.md`](../../CHANGELOG.md).
+This project follows the workspace release cadence. For cross-project changes that affect observability, also update the workspace root [`CHANGELOG.md`](https://github.com/starlink-awaken/omostation/blob/main/CHANGELOG.md).
