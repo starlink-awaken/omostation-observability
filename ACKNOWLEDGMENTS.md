@@ -13,7 +13,7 @@ We thank everyone who has contributed to `observability` through issues, pull re
 This project builds on ideas and tools from the open-source community. Notable influences include:
 
 - The [omostation workspace](https://github.com/starlink-awaken/omostation) community.
-- Open-source tools referenced in [`pyproject.toml`](pyproject.toml) / [`package.json`](package.json).
+- Open-source tools referenced in `pyproject.toml` / `package.json`.
 
 ## Individual Contributors
 

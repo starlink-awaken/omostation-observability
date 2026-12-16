@@ -14,7 +14,7 @@ Thank you for considering a contribution! This guide covers the development work
 ## Development Environment
 
 - **Stack**: Docker (Langfuse, Postgres, Python)
-- **Python requirement**: see [`pyproject.toml`](pyproject.toml) (if applicable)
+- **Python requirement**: see `pyproject.toml` (if applicable)
 
 ## Quick Start
 

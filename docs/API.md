@@ -22,7 +22,7 @@ Use Langfuse API and webhook bridge endpoints; see environment templates.
 ## Configuration
 
 - Stack: docker
-- Dependencies: see [`../pyproject.toml`](../pyproject.toml) (Python) or [`../package.json`](../package.json) (TypeScript).
+- Dependencies: see `../pyproject.toml` (Python) or `../package.json` (TypeScript).
 - Environment variables and ports: see workspace `protocols/port-registry.yaml` and root `.env.example`.
 
 ## Tests
