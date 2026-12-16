@@ -17,7 +17,7 @@ status: active
 
 1. [`AGENTS.md`](AGENTS.md)
 2. The deployment files directly related to the task
-3. Workspace context in [`../../CLAUDE.md`](https://github.com/starlink-awaken/omostation/blob/main/CLAUDE.md) when the task crosses project boundaries
+3. Workspace context in [`https://github.com/starlink-awaken/omostation/blob/main/CLAUDE.md`](https://github.com/starlink-awaken/omostation/blob/main/CLAUDE.md) when the task crosses project boundaries
 
 ## Project Role
 
@@ -45,7 +45,7 @@ docker compose logs -f
 
 ```bash
 git status --short
-uv run --with "pyyaml" python "../../bin/ssot/doc-ssot-lint.py" --json
+uv run --with "pyyaml" python "https://github.com/starlink-awaken/omostation/blob/main/bin/ssot/doc-ssot-lint.py" --json
 ```
 
 Report the checks you actually ran and any pre-existing dirty state that remains.
