@@ -1,0 +1,13 @@
+version: 2
+
+updates:
+# 本仓无 Python/JS 包清单，仅维护 GitHub Actions 版本更新。
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    groups:
+      actions:
+        update-types: ["minor", "patch"]
+    commit-message:
+      prefix: "chore(ci)"
